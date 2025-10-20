@@ -1,0 +1,375 @@
+<div class="wallet-modal-container">
+    <div class="modal-close">×</div>
+    <div class="modal-content">
+        <!-- Left Column - Wallet Selection -->
+        <div class="wallet-selection-column">
+            <h2>Connect a Wallet</h2>
+            
+            <!-- Installed Section -->
+            <div class="wallet-section">
+                <h3>Installed</h3>
+                <div class="wallet-item" data-wallet="Rabby Wallet">
+                    <div class="wallet-icon">R</div>
+                    <div class="wallet-info">
+                        <div class="wallet-name">Rabby Wallet</div>
+                        <div class="wallet-status">Recent</div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Recommended Section -->
+            <div class="wallet-section">
+                <h3>Recommended</h3>
+                <div class="wallet-item" data-wallet="MetaMask">
+                    <div class="wallet-icon">M</div>
+                    <div class="wallet-info">
+                        <div class="wallet-name">MetaMask</div>
+                    </div>
+                </div>
+                <div class="wallet-item" data-wallet="WalletConnect">
+                    <div class="wallet-icon">W</div>
+                    <div class="wallet-info">
+                        <div class="wallet-name">WalletConnect</div>
+                    </div>
+                </div>
+                <div class="wallet-item" data-wallet="Browser Wallet">
+                    <div class="wallet-icon">B</div>
+                    <div class="wallet-info">
+                        <div class="wallet-name">Browser Wallet</div>
+                    </div>
+                </div>
+                <div class="wallet-item" data-wallet="Coinbase Wallet">
+                    <div class="wallet-icon">C</div>
+                    <div class="wallet-info">
+                        <div class="wallet-name">Coinbase Wallet</div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Other Section -->
+            <div class="wallet-section">
+                <h3>Other</h3>
+                <div class="wallet-item" data-wallet="Trust Wallet">
+                    <div class="wallet-icon">T</div>
+                    <div class="wallet-info">
+                        <div class="wallet-name">Trust Wallet</div>
+                    </div>
+                </div>
+                <div class="wallet-item" data-wallet="Rainbow">
+                    <div class="wallet-icon">R</div>
+                    <div class="wallet-info">
+                        <div class="wallet-name">Rainbow</div>
+                    </div>
+                </div>
+                <div class="wallet-item" data-wallet="Bfrost Wallet">
+                    <div class="wallet-icon">B</div>
+                    <div class="wallet-info">
+                        <div class="wallet-name">Bfrost Wallet</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Right Column - Get Wallet Info -->
+        <div class="wallet-info-column">
+            <h2>Get a Wallet</h2>
+            
+            <div class="wallet-option">
+                <div class="wallet-header">
+                    <div class="wallet-icon-small">M</div>
+                    <div class="wallet-name">MetaMask</div>
+                </div>
+                <div class="wallet-description">Mobile Wallet and Extension</div>
+                <button class="get-wallet-btn" data-url="https://metamask.io/download/">GET</button>
+            </div>
+            
+            <div class="wallet-option">
+                <div class="wallet-header">
+                    <div class="wallet-icon-small">C</div>
+                    <div class="wallet-name">Coinbase Wallet</div>
+                </div>
+                <div class="wallet-description">Mobile Wallet and Extension</div>
+                <button class="get-wallet-btn" data-url="https://www.coinbase.com/wallet">GET</button>
+            </div>
+            
+            <div class="wallet-option">
+                <div class="wallet-header">
+                    <div class="wallet-icon-small">T</div>
+                    <div class="wallet-name">Trust Wallet</div>
+                </div>
+                <div class="wallet-description">Mobile Wallet and Extension</div>
+                <button class="get-wallet-btn" data-url="https://trustwallet.com/">GET</button>
+            </div>
+            
+            <div class="info-footer">
+                <p><strong>Not what you're looking for?</strong></p>
+                <p>Select a wallet on the left to get started with a different wallet provider.</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<style>
+    .wallet-modal-container {
+        background: white;
+        border-radius: 20px;
+        width: 900px;
+        max-width: 90vw;
+        max-height: 90vh;
+        overflow: hidden;
+        position: relative;
+        box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+    }
+
+    .modal-close {
+        position: absolute;
+        top: 20px;
+        right: 20px;
+        font-size: 24px;
+        cursor: pointer;
+        color: #666;
+        z-index: 10;
+        width: 30px;
+        height: 30px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: 50%;
+        transition: background-color 0.2s;
+    }
+
+    .modal-close:hover {
+        background-color: #f5f5f5;
+    }
+
+    .modal-content {
+        display: flex;
+        height: 600px;
+        max-height: 80vh;
+    }
+
+    /* Left Column Styles */
+    .wallet-selection-column {
+        flex: 1;
+        padding: 40px 30px;
+        border-right: 1px solid #e5e7eb;
+        overflow-y: auto;
+    }
+
+    .wallet-selection-column h2 {
+        font-size: 24px;
+        font-weight: 600;
+        margin-bottom: 30px;
+        color: #1f2937;
+    }
+
+    .wallet-section {
+        margin-bottom: 30px;
+    }
+
+    .wallet-section h3 {
+        font-size: 14px;
+        font-weight: 600;
+        color: #6b7280;
+        margin-bottom: 12px;
+        text-transform: uppercase;
+        letter-spacing: 0.5px;
+    }
+
+    .wallet-item {
+        display: flex;
+        align-items: center;
+        padding: 12px 16px;
+        border-radius: 12px;
+        margin-bottom: 8px;
+        cursor: pointer;
+        transition: all 0.2s ease;
+        border: 1px solid transparent;
+    }
+
+    .wallet-item:hover {
+        background-color: #f8fafc;
+        border-color: #e2e8f0;
+    }
+
+    .wallet-icon {
+        width: 40px;
+        height: 40px;
+        border-radius: 10px;
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin-right: 15px;
+        font-weight: bold;
+        color: white;
+        font-size: 16px;
+    }
+
+    .wallet-item[data-wallet="Rabby Wallet"] .wallet-icon {
+        background: #4CAF50;
+    }
+
+    .wallet-item[data-wallet="MetaMask"] .wallet-icon {
+        background: #F6851B;
+    }
+
+    .wallet-item[data-wallet="WalletConnect"] .wallet-icon {
+        background: #3B99FC;
+    }
+
+    .wallet-item[data-wallet="Browser Wallet"] .wallet-icon {
+        background: #FF6B6B;
+    }
+
+    .wallet-item[data-wallet="Coinbase Wallet"] .wallet-icon {
+        background: #0052FF;
+    }
+
+    .wallet-item[data-wallet="Trust Wallet"] .wallet-icon {
+        background: #3375BB;
+    }
+
+    .wallet-item[data-wallet="Rainbow"] .wallet-icon {
+        background: linear-gradient(135deg, #FF8863, #FF52A1);
+    }
+
+    .wallet-item[data-wallet="Bfrost Wallet"] .wallet-icon {
+        background: #FFD166;
+    }
+
+    .wallet-info {
+        flex: 1;
+    }
+
+    .wallet-name {
+        font-weight: 600;
+        font-size: 16px;
+        color: #1f2937;
+    }
+
+    .wallet-status {
+        font-size: 12px;
+        color: #10b981;
+        margin-top: 2px;
+    }
+
+    /* Right Column Styles */
+    .wallet-info-column {
+        flex: 1;
+        padding: 40px 30px;
+        background-color: #f8fafc;
+        overflow-y: auto;
+    }
+
+    .wallet-info-column h2 {
+        font-size: 24px;
+        font-weight: 600;
+        margin-bottom: 30px;
+        color: #1f2937;
+    }
+
+    .wallet-option {
+        background: white;
+        padding: 20px;
+        border-radius: 12px;
+        margin-bottom: 16px;
+        border: 1px solid #e5e7eb;
+    }
+
+    .wallet-header {
+        display: flex;
+        align-items: center;
+        margin-bottom: 8px;
+    }
+
+    .wallet-icon-small {
+        width: 32px;
+        height: 32px;
+        border-radius: 8px;
+        background: #667eea;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin-right: 12px;
+        font-weight: bold;
+        color: white;
+        font-size: 14px;
+    }
+
+    .wallet-option:nth-child(2) .wallet-icon-small {
+        background: #F6851B;
+    }
+
+    .wallet-option:nth-child(3) .wallet-icon-small {
+        background: #0052FF;
+    }
+
+    .wallet-option:nth-child(4) .wallet-icon-small {
+        background: #3375BB;
+    }
+
+    .wallet-description {
+        font-size: 14px;
+        color: #6b7280;
+        margin-bottom: 12px;
+    }
+
+    .get-wallet-btn {
+        background: #3b82f6;
+        color: white;
+        border: none;
+        padding: 8px 20px;
+        border-radius: 8px;
+        font-weight: 600;
+        cursor: pointer;
+        font-size: 14px;
+        transition: background-color 0.2s;
+    }
+
+    .get-wallet-btn:hover {
+        background: #2563eb;
+    }
+
+    .info-footer {
+        margin-top: 30px;
+        padding: 20px;
+        background: white;
+        border-radius: 12px;
+        border: 1px solid #e5e7eb;
+    }
+
+    .info-footer p {
+        margin: 0 0 8px 0;
+        font-size: 14px;
+        color: #6b7280;
+    }
+
+    .info-footer p:last-child {
+        margin-bottom: 0;
+    }
+
+    .info-footer strong {
+        color: #1f2937;
+    }
+
+    /* Responsive Design */
+    @media (max-width: 768px) {
+        .modal-content {
+            flex-direction: column;
+            height: auto;
+            max-height: 90vh;
+        }
+
+        .wallet-selection-column,
+        .wallet-info-column {
+            flex: none;
+            border-right: none;
+            border-bottom: 1px solid #e5e7eb;
+        }
+
+        .wallet-modal-container {
+            width: 95vw;
+        }
+    }
+</style>
